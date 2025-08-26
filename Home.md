@@ -1,6 +1,6 @@
-Welcome to the -Coffee-Export-Import-Global-Network- wiki!
+![alt](url)Welcome to the -Coffee-Export-Import-Global-Network- wiki!
 
-Coffee Export & Import Global Network Wiki
+Coffee Export & Import Global Network Wiki# ## ### 
 1. Home
 
 Welcome to the Coffee Export & Import Global Network wiki!
